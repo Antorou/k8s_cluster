@@ -15,13 +15,14 @@ spec:
       containers:
       - name: mongodb
         image: mongo:5.0
+
         ports:
         - containerPort: 27017
         env:
         - name: MONGO_INITDB_ROOT_USERNAME
           value: "admin"
         - name: MONGO_INITDB_ROOT_PASSWORD
-          value: "step1"
+          value: "password123"
         volumeMounts:
         - name: mongodb-storage
           mountPath: /data/db
